@@ -141,6 +141,15 @@
       "description": "My academic training related to web development and information technologies."
     },
     {
+      "institution": "CIFP César Manrique",
+      "degree": "Cybersecurity in Information Technology Environments",
+      "startDate": "October 2026",
+      "endDate": "Currently",
+      "grade": "Hours: 720",
+      "summary": "Define and implement security strategies in information systems, conducting cybersecurity assessments, identifying vulnerabilities, and implementing necessary measures to mitigate them, applying current regulations and industry standards, and responding effectively to incidents.",
+      "avatar": "/img/education/daw-avatar.webp"
+    },
+    {
       "institution": "Federación de Áreas Urbanas de Canarias (FAUCA)",
       "degree": "IFCT0109 - IT Security",
       "startDate": "February 2026",

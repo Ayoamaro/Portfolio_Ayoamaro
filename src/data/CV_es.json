@@ -141,6 +141,15 @@
       "description": "Mi formación académica relacionada con el desarrollo web y las tecnologías de la información."
     },
     {
+      "institution": "CIFP César Manrique",
+      "degree": "Ciberseguridad en Entornos de las Tecnologías de la Información",
+      "startDate": "Octubre 2026",
+      "endDate": "Actualmente",
+      "grade": "Horas: 720",
+      "summary": "Definir e implementar estrategias de seguridad en los sistemas de información, realizando diagnósticos de ciberseguridad, identificando vulnerabilidades e implantando las medidas necesarias para mitigarlas, aplicando la normativa vigente y los estándares del sector, y respondiendo ante incidentes de forma eficaz.",
+      "avatar": "/img/education/daw-avatar.webp"
+    },
+    {
       "institution": "Federación de Áreas Urbanas de Canarias (FAUCA)",
       "degree": "IFCT0109 - Seguridad Informática",
       "startDate": "Febrero 2026",
